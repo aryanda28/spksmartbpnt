@@ -11,6 +11,10 @@ return new class extends Migration
      */
     public function up(): void
     {
+        if (Schema::hasTable('sub_kriterias')) {
+            return;
+        }
+
         Schema::create('sub_kriterias', function (Blueprint $table) {
             $table->id();
             $table->foreignId('kriteria_id')->constrained()->onDelete('cascade');
