@@ -18,6 +18,7 @@ class DashboardController extends Controller
                 'periode_id',
                 DB::raw('COUNT(DISTINCT alternatif_id) as total_alternatif')
             )
+            ->whereHas('periode')
             ->with('periode')
             ->groupBy('periode_id')
             ->orderBy('periode_id', 'desc')

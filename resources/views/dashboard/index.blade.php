@@ -92,7 +92,7 @@
                                 </div>
                                 <div class="col col-stats ms-3 ms-sm-0">
                                     <div class="numbers">
-                                        <p class="card-category">{{ $item->periode->tahun}}</p>
+                                        <p class="card-category">{{ $item->periode?->tahun ?? '-' }}</p>
                                         <h4 class="card-title">{{ $item->total_alternatif }}</h4>
                                     </div>
                                 </div>
